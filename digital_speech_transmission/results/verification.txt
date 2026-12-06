@@ -1,0 +1,16 @@
+Execution engine: GNU Octave 9.4.0
+Recording: EECE442_Audio.wav, 208896 native samples at 48000 Hz.
+Reference: 69632 samples at 16000 Hz. Source: 34816 samples at 8000 Hz.
+PASS  Sampling grid, nonzero origin, interpolation and tone alias
+PASS  Odd/even record reconstruction and even Nyquist-bin convention
+PASS  Quantizer endpoints, threshold ties, shape, saturation and MSE
+PASS  Fixed and Huffman round trips, prefix property and known optimal length
+PASS  Singleton code, unused fixed labels and localized malformed Huffman frames
+PASS  Gray labels, symbol energy, odd payload and noiseless random-phase recovery
+PASS  Full speech chain, monotonic distortion, entropy bounds and noise-free equality
+PASS  Sampling MSE at 500 / 2000 Hz: 1.5 / 3.33649548013e-30
+PASS  Band-limited speech peak reconstruction error: 6.66133814775e-16
+PASS  Six noiseless fixed/Huffman source round trips.
+PASS  All 28 BER points within analytic Monte Carlo tolerance.
+PASS  Ideal 8-bit PCM: zero errors, waveform SNR 36.05231 dB.
+PASS  Fifteen WAV files passed the common-gain clipping check.
